@@ -1,0 +1,78 @@
+body{
+   background-color: black;
+    color: white;
+    margin: 0px;
+    padding: 0px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    padding: 15px;
+
+}
+.search{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ 
+}
+
+.sign1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+    height: 38px;
+    border: 1px solid gray;
+    padding: 10px;
+    background-color: black;
+    color: white;
+
+}
+.searchbar{
+    display: flex;
+    width: 350px;
+    border: 1px solid gray;
+    border-top-left-radius:20px;
+    border-bottom-left-radius:20px;
+    height: 17px;
+    padding: 10px;
+    background-color: black;
+
+}
+.searchbutton{
+    height: 38px;
+    border: 1px solid gray;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    width: 60px;
+    background-color: rgb(17, 17, 17);
+}
+.search1{
+    height: 38px;
+    width: 38px;
+     border: 1px solid gray;
+    border-radius: 90px;
+    margin-left: 10px;
+    padding: 1px;
+    background-color: black;
+    
+}
+.hello{
+    margin-right: 2px;
+    color: rgb(224, 220, 220);
+}
+.logobeer{
+    display: flex;
+    align-items: center;
+}
+
+input:focus {
+  border-color: #4883ca; /* Green border when focused */
+  outline: none; /* Optional: removes the blue outline */
+}
+
+
+
+
